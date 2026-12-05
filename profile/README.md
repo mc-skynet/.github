@@ -6,9 +6,9 @@ Personal NAS infrastructure and applications.
 
 | Repository | What it is | Status |
 | --- | --- | --- |
-| [music-assistant-ugos](https://github.com/mc-skynet/music-assistant-ugos) | [Music Assistant](https://www.music-assistant.io/) packaged for the UGOS Pro App Center (AMD64) | No public release yet |
-| [torrserver-ugos](https://github.com/mc-skynet/torrserver-ugos) | [TorrServer](https://github.com/YouROK/TorrServer) packaged for the UGOS Pro App Center (AMD64) | No public release yet |
-| `hermes-ugos` | [Hermes Agent](https://github.com/NousResearch/hermes-agent) packaged for the UGOS Pro App Center (AMD64) | Developer build |
+| [music-assistant-ugos](https://github.com/mc-skynet/music-assistant-ugos) | [Music Assistant](https://www.music-assistant.io/) packaged for the UGOS Pro App Center (AMD64) | Installed on a DXP2800; no public release yet |
+| [torrserver-ugos](https://github.com/mc-skynet/torrserver-ugos) | [TorrServer](https://github.com/YouROK/TorrServer) packaged for the UGOS Pro App Center (AMD64) | Installed on a DXP2800; no public release yet |
+| `hermes-ugos` | [Hermes Agent](https://github.com/NousResearch/hermes-agent) packaged for the UGOS Pro App Center (AMD64) | Developer build, installed on a DXP2800; repository is private |
 
 These are unofficial community packages. They are not affiliated with or endorsed by UGREEN or the upstream projects.
 
