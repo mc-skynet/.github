@@ -10,8 +10,8 @@ Personal NAS infrastructure and applications.
 | [torrserver-ugos](https://github.com/mc-skynet/torrserver-ugos) | [TorrServer](https://github.com/YouROK/TorrServer) packaged for the UGOS Pro App Center (AMD64) | Built and installed on a DXP2800; no public release yet |
 | `hermes-ugos` | [Hermes Agent](https://github.com/NousResearch/hermes-agent) packaged for the UGOS Pro App Center (AMD64) | Developer build, installed on a DXP2800; repository is private |
 | `zigbee2mqtt-ugos` | [Zigbee2MQTT](https://www.zigbee2mqtt.io/) with an Eclipse Mosquitto broker for a USB Zigbee coordinator (AMD64) | Built and installed on a DXP2800; kept locally, no repository |
-| `gitea-ugos` | [Gitea](https://about.gitea.com/) self-hosted Git service with built-in SSH (AMD64) | Built and smoke-tested locally; not installed on a NAS yet; repository is private |
-| `wardrowbe-ugos` | [Wardrowbe](https://github.com/Anyesh/wardrowbe) wardrobe manager with AI outfit suggestions, bundled with PostgreSQL and Redis (AMD64) | Package sources and Compose stack tested; UPK build pending; not installed on a NAS yet; repository is private |
+| `gitea-ugos` | [Gitea](https://about.gitea.com/) self-hosted Git service with built-in SSH (AMD64) | Built and installed on a DXP2800; repository is private |
+| `wardrowbe-ugos` | [Wardrowbe](https://github.com/Anyesh/wardrowbe) wardrobe manager with AI outfit suggestions, bundled with PostgreSQL and Redis (AMD64) | Package sources and Compose stack tested; a first install failed under UGOS access lists and the fix is in the next build; repository is private |
 
 These are unofficial community packages. They are not affiliated with or endorsed by UGREEN or the upstream projects.
 
